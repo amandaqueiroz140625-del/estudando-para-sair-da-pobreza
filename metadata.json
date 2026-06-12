@@ -1,0 +1,6 @@
+{
+  "name": "EduFlow",
+  "description": "An elegant, interactive workspace for managing study materials, subjects, schedules, and learning progress.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
